@@ -1,0 +1,11 @@
+{
+  "title": "Lokenath Banquet",
+  "description": "This elegant wedding banquet booking platform features stunning visuals, interactive inquiries, and promotional offers to enhance user experience and streamline reservations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
